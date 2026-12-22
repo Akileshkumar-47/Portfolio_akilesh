@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chem Optimizer | Akilesh Kumar</title>
+<meta name="description" content="A full stack platform that predicts chemical reactions and helps optimise synthesis.">
+<meta name="theme-color" content="#f3f4f7">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;600;700&family=Nothing+You+Could+Do&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+// Dark from 7 pm to 6 am on the visitor's clock
+(function () {
+  var h = new Date().getHours();
+  document.documentElement.dataset.theme = h >= 19 || h < 6 ? 'dark' : 'light';
+})();
+</script>
+</head>
+<body class="detail-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 60 44"><path d="M3 40L17 5h8l14 35" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><path d="M12 30h18" fill="none" stroke="currentColor" stroke-width="6"/><path d="M38 4v36M57 4L41 22l16 18" fill="none" stroke="#e30613" stroke-width="7" stroke-linejoin="round"/></svg><span><b>Akilesh Kumar</b>Full Stack &amp; Game Developer</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="contact.html">Contact</a>
+    <span class="nav-social"><a class="nav-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg> LinkedIn</a><a class="nav-li" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg> GitHub</a></span>
+  </nav>
+  <a class="head-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+  <a class="head-li gh" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+  <a class="btn header-cta" href="contact.html">Let’s Talk <svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+</header>
+
+<main id="main">
+  <article class="detail">
+    <div class="detail-img" style="background:#eef0f4"><img src="images/chem-optimizer.svg" alt="Illustration for Chem Optimizer" style="view-transition-name:chem-optimizer"></div>
+    <div class="detail-text">
+      <p class="label in">AI reaction platform</p>
+      <h1 class="in">Chem Optimizer</h1>
+      <p class="lead in">A full stack platform that predicts chemical reactions and helps optimise synthesis.</p>
+      <ul class="dots">
+        <li class="in">Machine learning and NLP models that analyse compounds, predict outcomes and estimate costs</li>
+        <li class="in">Toxicity assessment and environmentally friendly pathway recommendations</li>
+        <li class="in">Molecular data from PubChem and ChEMBL</li>
+        <li class="in">Responsive React frontend on a FastAPI backend</li>
+      </ul>
+      <h2 class="in">Built with</h2>
+      <ul class="chips in"><li>React.js</li><li>FastAPI</li><li>Python</li><li>MongoDB</li><li>NLP</li><li>REST APIs</li></ul>
+    </div>
+  </article>
+  <section class="steps">
+    <h2 class="r">How it works</h2>
+    <ol>
+      <li class="r"><h3>Look up</h3><p>Compound data comes in from PubChem and ChEMBL.</p></li>
+      <li class="r"><h3>Predict</h3><p>Machine learning models predict how the reaction turns out.</p></li>
+      <li class="r"><h3>Check</h3><p>The platform assesses toxicity and estimates the cost.</p></li>
+      <li class="r"><h3>Improve</h3><p>It recommends a more environmentally friendly pathway.</p></li>
+    </ol>
+  </section>
+  <div class="pager">
+    <a href="projects.html">All projects</a>
+    <a class="next" href="dungeon-escape.html"><span>Next project</span>Dungeon Escape <svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
+  </div>
+</main>
+
+<footer>
+  <span>© 2026 C. Akilesh Kumar</span>
+  <a class="foot-mail" href="mailto:akileshkumar191105@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg> akileshkumar191105@gmail.com</a>
+  <div class="social">
+        <a href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+        <a href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akileshkumar191105@gmail.com" target="_blank" rel="noopener" aria-label="Email me" title="Email akileshkumar191105@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+      </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About | Akilesh Kumar</title>
+<meta name="description" content="About C. Akilesh Kumar: computer science student, full stack developer and game developer in Chennai.">
+<meta name="theme-color" content="#f3f4f7">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;600;700&family=Nothing+You+Could+Do&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+// Dark from 7 pm to 6 am on the visitor's clock
+(function () {
+  var h = new Date().getHours();
+  document.documentElement.dataset.theme = h >= 19 || h < 6 ? 'dark' : 'light';
+})();
+</script>
+</head>
+<body class="about-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 60 44"><path d="M3 40L17 5h8l14 35" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><path d="M12 30h18" fill="none" stroke="currentColor" stroke-width="6"/><path d="M38 4v36M57 4L41 22l16 18" fill="none" stroke="#e30613" stroke-width="7" stroke-linejoin="round"/></svg><span><b>Akilesh Kumar</b>Full Stack &amp; Game Developer</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html" aria-current="page">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <span class="nav-social"><a class="nav-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg> LinkedIn</a><a class="nav-li" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg> GitHub</a></span>
+  </nav>
+  <a class="head-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+  <a class="head-li gh" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+  <a class="btn header-cta" href="contact.html">Let’s Talk <svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+</header>
+
+<main id="main">
+  <section class="about">
+    <div class="about-text">
+      <p class="label in">About me</p>
+      <h1 class="in">I take ideas all the way<br class="m"> to<br class="d"> something people<br class="m"> can <em>use or play.</em></h1>
+      <p class="lead in">I’m a Computer Science and Engineering student in Chennai, specialising in data science. Some days that means an AI platform with a React frontend. Other days it’s a first-person shooter built in Blueprints. I speak English and Tamil, and I like teaching what I learn.</p>
+      <div class="actions in"><a class="btn" href="projects.html">See My Projects <svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a><a class="btn ghost" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg> Connect on LinkedIn</a><a class="btn ghost" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg> My GitHub</a></div>
+    </div>
+    <dl class="stats">
+      <div class="in"><dt>CGPA</dt><dd data-count="8.2">8.2</dd></div>
+      <div class="in"><dt>Featured projects</dt><dd data-count="4">4</dd></div>
+      <div class="in"><dt>VIT Hackathon</dt><dd>Top <span data-count="5">5</span></dd></div>
+      <div class="in"><dt>Graduating</dt><dd>2027</dd></div>
+    </dl>
+  </section>
+
+  <section class="process">
+    <div class="process-head">
+      <p class="label r">My process</p>
+      <h2 class="r">How I work</h2>
+      <p class="r">The same five steps take me from an idea to something people can use or play, whether it’s a web app or a game.</p>
+    </div>
+    <ol class="timeline">
+      <li class="step r"><span class="num">01</span><div class="card"><h3>Understand</h3><p>I start with the problem and the people it’s for. What should they be able to do, and what would make it feel good?</p></div></li>
+      <li class="step r"><span class="num">02</span><div class="card"><h3>Plan</h3><p>I sketch the screens, the data or the game mechanics, and break the work into small parts I can build and test.</p></div></li>
+      <li class="step r"><span class="num">03</span><div class="card"><h3>Build</h3><p>I write the code in React, Node.js or Python, or script the gameplay in Unreal Engine 5 with Blueprints.</p></div></li>
+      <li class="step r"><span class="num">04</span><div class="card"><h3>Test and refine</h3><p>I try it the way a user or player would, fix what breaks and polish what feels rough.</p></div></li>
+      <li class="step r"><span class="num">05</span><div class="card"><h3>Share</h3><p>I present the result, put the code on GitHub and take the feedback into the next version.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="journey">
+    <div>
+      <h2 class="r">Education</h2>
+      <ol class="entries">
+        <li class="r"><span class="when">2023 – 2027</span><h3>Sathyabama Institute of Science and Technology</h3><p>B.E. Computer Science &amp; Engineering, Data Science specialisation.</p></li>
+        <li class="r"><span class="when">2022 – 2023</span><h3>SBOA Schools and Junior Colleges</h3><p>Higher Secondary Education.</p></li>
+      </ol>
+    </div>
+    <div>
+      <h2 class="r">Achievements</h2>
+      <ol class="entries">
+        <li class="r"><span class="when">Top 5</span><h3>VIT Hackathon</h3><p>Planned, built and presented a solution with my team.</p></li>
+        <li class="r"><span class="when">Mentor</span><h3>“Hack the C” workshop</h3><p>Taught first-year students the core concepts of C programming.</p></li>
+        <li class="r"><span class="when">State level</span><h3>Badminton</h3><p>Represented my school, with winning certificates in Under-13 and Under-15.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="strengths">
+    <div>
+      <h2 class="r">My strengths</h2>
+      <dl class="facts">
+        <div class="r"><dt>Problem solving</dt><dd>I break a big problem into parts I can build and test.</dd></div>
+        <div class="r"><dt>Teamwork</dt><dd>I’ve planned, built and presented with a team against the clock.</dd></div>
+        <div class="r"><dt>Quick learning</dt><dd>I pick up new tools by making something with them.</dd></div>
+        <div class="r"><dt>Creativity</dt><dd>I enjoy finding the idea as much as building it.</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h2 class="r">A bit more</h2>
+      <dl class="facts">
+        <div class="r"><dt>Email</dt><dd><a href="mailto:akileshkumar191105@gmail.com">akileshkumar191105@gmail.com</a></dd></div>
+        <div class="r"><dt>Languages</dt><dd>English (professional), Tamil (native)</dd></div>
+        <div class="r"><dt>Based in</dt><dd>Chennai, Tamil Nadu, India</dd></div>
+        <div class="r"><dt>Off screen</dt><dd>Badminton, up to State level</dd></div>
+        <div class="r"><dt>Learning now</dt><dd>More C++ and Unreal Engine 5</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="cta-text r">
+      <h2 aria-label="Got a web app or a game in mind?">Got <span class="swap" aria-hidden="true">a web app</span> in mind?</h2>
+      <p>Pick what it’s about and tell me more. I’d love to help build it.</p>
+      <ul class="cta-topics">
+        <li><a href="contact.html?topic=A%20web%20app">A web app</a></li>
+        <li><a href="contact.html?topic=A%20game">A game</a></li>
+        <li><a href="contact.html?topic=A%20job%20or%20internship">A job or internship</a></li>
+        <li><a href="contact.html?topic=Something%20else">Something else</a></li>
+      </ul>
+    </div>
+    <a class="btn white r" href="contact.html">Let’s Talk <svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 C. Akilesh Kumar</span>
+  <a class="foot-mail" href="mailto:akileshkumar191105@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg> akileshkumar191105@gmail.com</a>
+  <div class="social">
+        <a href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+        <a href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akileshkumar191105@gmail.com" target="_blank" rel="noopener" aria-label="Email me" title="Email akileshkumar191105@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+      </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

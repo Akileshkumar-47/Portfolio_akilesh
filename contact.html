@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Akilesh Kumar</title>
+<meta name="description" content="Get in touch with Akilesh Kumar, full stack and game developer.">
+<meta name="theme-color" content="#f3f4f7">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;600;700&family=Nothing+You+Could+Do&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+// Dark from 7 pm to 6 am on the visitor's clock
+(function () {
+  var h = new Date().getHours();
+  document.documentElement.dataset.theme = h >= 19 || h < 6 ? 'dark' : 'light';
+})();
+</script>
+</head>
+<body class="dark-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 60 44"><path d="M3 40L17 5h8l14 35" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><path d="M12 30h18" fill="none" stroke="currentColor" stroke-width="6"/><path d="M38 4v36M57 4L41 22l16 18" fill="none" stroke="#e30613" stroke-width="7" stroke-linejoin="round"/></svg><span><b>Akilesh Kumar</b>Full Stack &amp; Game Developer</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+    <span class="nav-social"><a class="nav-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg> LinkedIn</a><a class="nav-li" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg> GitHub</a></span>
+  </nav>
+  <a class="head-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+  <a class="head-li gh" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+  <a class="btn header-cta" href="contact.html">Let’s Talk <svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+</header>
+
+<main id="main">
+  <section class="contact">
+    <svg class="deco" viewBox="0 0 900 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><g stroke-linecap="round" stroke-width="150">
+      <path style="--t:13s" d="M560 330L900-10" stroke="#5d0910"/><path style="--t:9s" d="M520 690L960 250" stroke="#970b15"/><path style="--t:11s" d="M470 1010L980 560" stroke="#e30613" stroke-width="190"/></g></svg>
+    <div class="contact-in">
+      <h1 class="in">Got a project in mind?</h1>
+      <p class="lead in">Tell me about your web app or game. Email is the fastest way to reach me.</p>
+      <a class="email in" href="mailto:akileshkumar191105@gmail.com">akileshkumar191105<wbr>@gmail.com</a>
+      <div class="actions in">
+        <button class="btn clear" id="copy" data-email="akileshkumar191105@gmail.com" aria-live="polite">Copy email</button>
+      </div>
+      <div class="actions links in">
+        <a href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg> LinkedIn</a>
+        <a href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg> GitHub</a>
+      </div>
+      <p class="foot-end">Chennai, Tamil Nadu, India<br>© 2026 C. Akilesh Kumar</p>
+    </div>
+    <form class="mail-form in" id="mail-form" action="https://formsubmit.co/akileshkumar191105@gmail.com" method="POST" target="send-frame" data-email="akileshkumar191105@gmail.com">
+      <h2>Write me a message</h2>
+      <label>Your name<input name="name" autocomplete="name" required></label>
+      <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+      <label>What’s it about?<select name="topic"><option>A web app</option><option>A game</option><option>A job or internship</option><option>Something else</option></select></label>
+      <label>Message<textarea name="message" rows="5" required></textarea></label>
+      <input type="text" name="_honey" class="honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New message from your portfolio">
+      <input type="hidden" name="_next" value="">
+      <input type="hidden" name="Sent at (India time)" value="">
+      <button class="btn" id="send">Submit</button>
+      <p id="form-status" role="status"></p>
+    </form>
+    <iframe name="send-frame" class="send-frame" title="Message sending" tabindex="-1" aria-hidden="true"></iframe>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

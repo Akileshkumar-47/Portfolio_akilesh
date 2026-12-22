@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Akilesh Kumar</title>
+<meta name="description" content="Games and full stack projects by Akilesh Kumar: Shadow Strike, Chem Optimizer, Dungeon Escape and Smart Cart.">
+<meta name="theme-color" content="#f3f4f7">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;600;700&family=Nothing+You+Could+Do&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+// Dark from 7 pm to 6 am on the visitor's clock
+(function () {
+  var h = new Date().getHours();
+  document.documentElement.dataset.theme = h >= 19 || h < 6 ? 'dark' : 'light';
+})();
+</script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 60 44"><path d="M3 40L17 5h8l14 35" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><path d="M12 30h18" fill="none" stroke="currentColor" stroke-width="6"/><path d="M38 4v36M57 4L41 22l16 18" fill="none" stroke="#e30613" stroke-width="7" stroke-linejoin="round"/></svg><span><b>Akilesh Kumar</b>Full Stack &amp; Game Developer</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="contact.html">Contact</a>
+    <span class="nav-social"><a class="nav-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg> LinkedIn</a><a class="nav-li" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg> GitHub</a></span>
+  </nav>
+  <a class="head-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+  <a class="head-li gh" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+  <a class="btn header-cta" href="contact.html">Let’s Talk <svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <h1 class="in">Projects</h1>
+    <p class="lead in">Two games and two full stack builds. <a href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener">More on GitHub</a></p>
+  </section>
+  <div class="projects">
+    <a class="project in" href="shadow-strike.html">
+      <span class="p-img"><img src="images/shadow-strike.svg" alt="" style="view-transition-name:shadow-strike"></span>
+      <span class="p-text"><strong>Shadow Strike</strong>A first-person shooter prototype built with Blueprint Visual Scripting.<small>Unreal Engine 5, Blueprints, Blender</small></span><span class="go"><svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="project in" href="chem-optimizer.html">
+      <span class="p-img"><img src="images/chem-optimizer.svg" alt="" style="view-transition-name:chem-optimizer"></span>
+      <span class="p-text"><strong>Chem Optimizer</strong>A full stack platform that predicts chemical reactions and helps optimise synthesis.<small>React.js, FastAPI, Python, MongoDB</small></span><span class="go"><svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="project in" href="dungeon-escape.html">
+      <span class="p-img"><img src="images/dungeon-escape.svg" alt="" style="view-transition-name:dungeon-escape"></span>
+      <span class="p-text"><strong>Dungeon Escape</strong>A third-person 3D adventure prototype about exploration and puzzle-solving.<small>Unreal Engine 5, Blueprints, Blender</small></span><span class="go"><svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></span>
+    </a>
+    <a class="project in" href="smart-cart.html">
+      <span class="p-img"><img src="images/smart-cart.svg" alt="" style="view-transition-name:smart-cart"></span>
+      <span class="p-text"><strong>Smart Cart</strong>A shopping cart that identifies products and automates retail checkout.<small>Raspberry Pi, ESP32-CAM, Python, OpenCV</small></span><span class="go"><svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></span>
+    </a>
+  </div>
+  <section class="numbers">
+    <div class="r"><strong>2</strong><p>Game prototypes made in Unreal Engine 5, one first-person and one third-person</p></div>
+    <div class="r"><strong>2</strong><p>Full stack platforms with AI, from the interface to the database</p></div>
+    <div class="r"><strong>Top 5</strong><p>Shortlisted at the VIT Hackathon for a solution built as a team</p></div>
+    <div class="r"><a href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg> See my code</a><p>My GitHub profile, with the repositories I share publicly</p></div>
+  </section>
+
+  <section class="cta">
+    <div class="cta-text r">
+      <h2 aria-label="Got a web app or a game in mind?">Got <span class="swap" aria-hidden="true">a web app</span> in mind?</h2>
+      <p>Pick what it’s about and tell me more. I’d love to help build it.</p>
+      <ul class="cta-topics">
+        <li><a href="contact.html?topic=A%20web%20app">A web app</a></li>
+        <li><a href="contact.html?topic=A%20game">A game</a></li>
+        <li><a href="contact.html?topic=A%20job%20or%20internship">A job or internship</a></li>
+        <li><a href="contact.html?topic=Something%20else">Something else</a></li>
+      </ul>
+    </div>
+    <a class="btn white r" href="contact.html">Let’s Talk <svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 C. Akilesh Kumar</span>
+  <a class="foot-mail" href="mailto:akileshkumar191105@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg> akileshkumar191105@gmail.com</a>
+  <div class="social">
+        <a href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+        <a href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akileshkumar191105@gmail.com" target="_blank" rel="noopener" aria-label="Email me" title="Email akileshkumar191105@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+      </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

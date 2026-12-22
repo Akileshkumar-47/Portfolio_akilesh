@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shadow Strike | Akilesh Kumar</title>
+<meta name="description" content="A first-person shooter prototype built with Blueprint Visual Scripting.">
+<meta name="theme-color" content="#f3f4f7">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;600;700&family=Nothing+You+Could+Do&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+// Dark from 7 pm to 6 am on the visitor's clock
+(function () {
+  var h = new Date().getHours();
+  document.documentElement.dataset.theme = h >= 19 || h < 6 ? 'dark' : 'light';
+})();
+</script>
+</head>
+<body class="detail-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 60 44"><path d="M3 40L17 5h8l14 35" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><path d="M12 30h18" fill="none" stroke="currentColor" stroke-width="6"/><path d="M38 4v36M57 4L41 22l16 18" fill="none" stroke="#e30613" stroke-width="7" stroke-linejoin="round"/></svg><span><b>Akilesh Kumar</b>Full Stack &amp; Game Developer</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="contact.html">Contact</a>
+    <span class="nav-social"><a class="nav-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg> LinkedIn</a><a class="nav-li" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg> GitHub</a></span>
+  </nav>
+  <a class="head-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+  <a class="head-li gh" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+  <a class="btn header-cta" href="contact.html">Let’s Talk <svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+</header>
+
+<main id="main">
+  <article class="detail">
+    <div class="detail-img" style="background:#07090d"><img src="images/shadow-strike.svg" alt="Illustration for Shadow Strike" style="view-transition-name:shadow-strike"></div>
+    <div class="detail-text">
+      <p class="label in">First-person shooter, Jan – Feb 2026</p>
+      <h1 class="in">Shadow Strike</h1>
+      <p class="lead in">A first-person shooter prototype built with Blueprint Visual Scripting.</p>
+      <ul class="dots">
+        <li class="in">Player movement, jumping, sprinting and first-person camera controls</li>
+        <li class="in">Shooting mechanics using line tracing and collision detection</li>
+        <li class="in">Health, damage, ammunition and target interaction systems</li>
+        <li class="in">A playable 3D environment built with game assets, materials and lighting</li>
+      </ul>
+      <h2 class="in">Built with</h2>
+      <ul class="chips in"><li>Unreal Engine 5</li><li>Blueprints</li><li>Blender</li></ul>
+    </div>
+  </article>
+  <section class="steps">
+    <h2 class="r">How it plays</h2>
+    <ol>
+      <li class="r"><h3>Move</h3><p>Walk, sprint and jump through the level in first person.</p></li>
+      <li class="r"><h3>Aim</h3><p>A line trace from the camera decides what each shot hits.</p></li>
+      <li class="r"><h3>Shoot</h3><p>Targets take damage while your ammunition runs down.</p></li>
+      <li class="r"><h3>Survive</h3><p>Your health drops as you take damage.</p></li>
+    </ol>
+  </section>
+  <div class="pager">
+    <a href="projects.html">All projects</a>
+    <a class="next" href="chem-optimizer.html"><span>Next project</span>Chem Optimizer <svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
+  </div>
+</main>
+
+<footer>
+  <span>© 2026 C. Akilesh Kumar</span>
+  <a class="foot-mail" href="mailto:akileshkumar191105@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg> akileshkumar191105@gmail.com</a>
+  <div class="social">
+        <a href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+        <a href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akileshkumar191105@gmail.com" target="_blank" rel="noopener" aria-label="Email me" title="Email akileshkumar191105@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+      </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

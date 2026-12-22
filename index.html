@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akilesh Kumar | Full Stack &amp; Game Developer</title>
+<meta name="description" content="C. Akilesh Kumar is a full stack and game developer in Chennai working with React, Node.js, Python and Unreal Engine 5.">
+<meta name="theme-color" content="#f3f4f7">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;600;700&family=Nothing+You+Could+Do&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+// Dark from 7 pm to 6 am on the visitor's clock
+(function () {
+  var h = new Date().getHours();
+  document.documentElement.dataset.theme = h >= 19 || h < 6 ? 'dark' : 'light';
+})();
+</script>
+</head>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html"><svg aria-hidden="true" viewBox="0 0 60 44"><path d="M3 40L17 5h8l14 35" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><path d="M12 30h18" fill="none" stroke="currentColor" stroke-width="6"/><path d="M38 4v36M57 4L41 22l16 18" fill="none" stroke="#e30613" stroke-width="7" stroke-linejoin="round"/></svg><span><b>Akilesh Kumar</b>Full Stack &amp; Game Developer</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="skills.html">Skills</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <span class="nav-social"><a class="nav-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg> LinkedIn</a><a class="nav-li" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg> GitHub</a></span>
+  </nav>
+  <a class="head-li" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+  <a class="head-li gh" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+  <a class="btn header-cta" href="contact.html">Let’s Talk <svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <canvas id="world" aria-hidden="true"></canvas>
+    <div class="hero-text">
+      <p class="label dark in">Hello, I’m</p>
+      <h1 class="in">Akilesh <em>Kumar</em></h1>
+      <p class="role in" aria-label="Full Stack and Game Developer"><span id="typed" aria-hidden="true">Full Stack &amp; Game Developer</span></p>
+      <p class="lead in">I build web apps with React and Node.js, and playable worlds in Unreal Engine 5.</p>
+      <div class="actions in">
+        <a class="btn" href="projects.html">View My Work <svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
+        <a class="btn ghost" href="contact.html">Hire Me <svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg> LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg> GitHub</a>
+      </div>
+    </div>
+    <p class="script hero-script" aria-hidden="true">Building<br>Playable<br>Worlds<svg viewBox="0 0 120 20"><path pathLength="1" d="M3 16C40 8 80 4 117 4"/></svg></p>
+    <a class="latest in" href="dungeon-escape.html">
+      <img src="images/dungeon-escape.svg" alt="">
+      <span><small>Latest game</small><strong>Dungeon Escape</strong>3D adventure, Unreal Engine 5</span>
+      <svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg>
+    </a>
+    <div class="hud">
+      <p id="hint">Move your mouse to fly</p>
+      <p class="score">Gems <b id="score">0</b></p>
+      <button id="pause">Pause</button>
+    </div>
+    <div class="marquee">
+      <ul><li>React.js</li><li>Node.js</li><li>Unreal Engine 5</li><li>Express.js</li><li>MongoDB</li><li>Blueprint</li><li>Python</li><li>FastAPI</li><li>Blender</li><li>Tailwind CSS</li><li>Django</li><li>OpenCV</li><li>C++</li><li>SQL</li></ul>
+      <ul aria-hidden="true"><li>React.js</li><li>Node.js</li><li>Unreal Engine 5</li><li>Express.js</li><li>MongoDB</li><li>Blueprint</li><li>Python</li><li>FastAPI</li><li>Blender</li><li>Tailwind CSS</li><li>Django</li><li>OpenCV</li><li>C++</li><li>SQL</li></ul>
+    </div>
+  </section>
+
+  <section class="duo">
+    <div class="r">
+      <img src="images/chem-optimizer.svg" alt="" loading="lazy">
+      <h2>I build web apps</h2>
+      <p>React on the front, Node.js or FastAPI behind it and MongoDB underneath. My recent work adds AI that predicts chemical reactions and recognises products.</p>
+      <ul class="chips"><li>React.js</li><li>Node.js</li><li>FastAPI</li><li>MongoDB</li></ul>
+      <p class="links-row"><a href="chem-optimizer.html">Chem Optimizer</a><a href="smart-cart.html">Smart Cart</a></p>
+    </div>
+    <div class="r">
+      <img src="images/shadow-strike.svg" alt="" loading="lazy">
+      <h2>I make games</h2>
+      <p>First-person shooting, third-person exploring, puzzles and traps. I script the mechanics in Blueprint and prepare assets in Blender.</p>
+      <ul class="chips"><li>Unreal Engine 5</li><li>Blueprint</li><li>Blender</li><li>C++</li></ul>
+      <p class="links-row"><a href="shadow-strike.html">Shadow Strike</a><a href="dungeon-escape.html">Dungeon Escape</a></p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="cta-text r">
+      <h2 aria-label="Got a web app or a game in mind?">Got <span class="swap" aria-hidden="true">a web app</span> in mind?</h2>
+      <p>Pick what it’s about and tell me more. I’d love to help build it.</p>
+      <ul class="cta-topics">
+        <li><a href="contact.html?topic=A%20web%20app">A web app</a></li>
+        <li><a href="contact.html?topic=A%20game">A game</a></li>
+        <li><a href="contact.html?topic=A%20job%20or%20internship">A job or internship</a></li>
+        <li><a href="contact.html?topic=Something%20else">Something else</a></li>
+      </ul>
+    </div>
+    <a class="btn white r" href="contact.html">Let’s Talk <svg class="i" aria-hidden="true"><use href="images/icons.svg#arrow"/></svg></a>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 C. Akilesh Kumar</span>
+  <a class="foot-mail" href="mailto:akileshkumar191105@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg> akileshkumar191105@gmail.com</a>
+  <div class="social">
+        <a href="https://github.com/Akileshkumar-47" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="images/icons.svg#github"/></svg></a>
+        <a href="https://www.linkedin.com/in/akileshkumar-chander-008164311" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="images/icons.svg#linkedin"/></svg></a>
+        <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akileshkumar191105@gmail.com" target="_blank" rel="noopener" aria-label="Email me" title="Email akileshkumar191105@gmail.com"><svg class="i" aria-hidden="true"><use href="images/icons.svg#mail"/></svg></a>
+      </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="world.js"></script>
+</body>
+</html>
